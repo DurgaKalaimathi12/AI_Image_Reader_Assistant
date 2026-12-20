@@ -1,9 +1,10 @@
 # python libraries to install
-# torch
-# torchvision
-# easyocr
-# opencv-python
-# pillow
-# streamlit
-# requests
-# python-dotenv
+torch
+torchvision
+easyocr
+opencv-python-headless
+pillow
+streamlit
+requests
+google-genai
+python-dotenv

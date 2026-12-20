@@ -3,6 +3,7 @@ import base64
 from main import extract_text
 from main import ask_gemini
 
+st.success ("Application started successfully")
 with open("background.png", "rb") as image_file:
     encoded_image = base64.b64encode(image_file.read()).decode()
 

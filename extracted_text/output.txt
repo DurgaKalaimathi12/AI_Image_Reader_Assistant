@@ -1,0 +1,66 @@
+Project
+2 -
+0
+Firstclass java
+SecondClass java
+test C  Users| Bugral Desktopl Java stuffl test
+no usages
+idea
+public
+class
+Firstclass
+1
+out
+usage
+Src
+public static
+void calculate(int birthyear) {
+Firstclass
+int
+age-(2023-birthyear) ;
+SecondClass
+System.out.println("your age is
+age) ;
+testiml
+External Libraries
+Scratches and Consoles
+no usages
+public static void main(String[] args)
+System.out.println("this program is going
+to calculate your
+age ") ;
+calculate
+birthyear: 2000) ;
+10
+12
+13
+15
+16
+uild:
+Build Output
+test: build failed At 6.02.2023 19.24 with
+error
+sec, 947 ms
+C:lUsers] BugralDesktop]Java_stuffltestlsrc]Secondclass_java:15:6
+5
+SecondClass java src
+error
+java
+reached
+end
+of file While parsing
+reached end of file while parsing:15
+Version Control
+TODO
+Problems
+Terminal
+Services
+Build
+uild completed with
+error and
+warnings in 3 sec, 947 ms
+minutes ago)
+13.1
+CRLF
+UTF-8
+spaces

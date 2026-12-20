@@ -1,0 +1,9 @@
+# python libraries to install
+# torch
+# torchvision
+# easyocr
+# opencv-python
+# pillow
+# streamlit
+# requests
+# python-dotenv
